@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calcwise — Pitch deck</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #0f172a; color: #e2e8f0; }
+    .deck { }
+    .slide { min-height: 100vh; display: none; flex-direction: column; justify-content: center; padding: 8vh 10vw; }
+    .slide.active { display: flex; }
+    .kicker { color: #818cf8; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; margin-bottom: 18px; }
+    h1 { font-size: 52px; letter-spacing: -1.5px; margin: 0 0 20px; line-height: 1.1; }
+    h2 { font-size: 38px; letter-spacing: -1px; margin: 0 0 24px; line-height: 1.15; }
+    p, li { font-size: 21px; color: #cbd5e1; line-height: 1.5; }
+    ul { padding-left: 26px; }
+    li { margin-bottom: 12px; }
+    strong { color: #fff; }
+    .accent { color: #818cf8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; width: 100%; }
+    .box { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 24px; }
+    .box h3 { margin: 0 0 10px; font-size: 20px; color: #fff; }
+    .box p { font-size: 16px; margin: 0; }
+    .price { font-size: 44px; font-weight: 800; color: #fff; }
+    .price small { font-size: 18px; color: #94a3b8; font-weight: 500; }
+    .nav { position: fixed; bottom: 22px; right: 26px; display: flex; gap: 10px; align-items: center; }
+    .nav button { background: #4f46e5; color: #fff; border: none; border-radius: 8px; padding: 10px 16px; font-size: 15px; cursor: pointer; }
+    .nav button.secondary { background: #1e293b; border: 1px solid #334155; }
+    .counter { font-size: 14px; color: #64748b; }
+    .hint { position: fixed; bottom: 26px; left: 26px; font-size: 13px; color: #475569; }
+    @media print {
+      body { background: #fff; color: #0f172a; }
+      .slide { display: flex !important; page-break-after: always; min-height: auto; padding: 40px; }
+      h1, h2, h3, .price, strong { color: #0f172a; }
+      p, li, .box p { color: #334155; }
+      .box { background: #f1f5f9; border-color: #e2e8f0; }
+      .nav, .hint { display: none; }
+      .kicker, .accent { color: #4f46e5; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="slide active">
+    <div class="kicker">Calcwise</div>
+    <h1>Des calculateurs interactifs qui transforment vos visiteurs en <span class="accent">demandes qualifiées</span></h1>
+    <p>Un produit white-label pour les agences web et les équipes lead generation B2B. Installé en 2 lignes de code, rentabilisé dès le premier client.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Le problème</div>
+    <h2>Vos clients veulent plus de demandes. Leur site ne le leur permet pas.</h2>
+    <ul>
+      <li>Un calculateur <strong>sur mesure coûte plusieurs milliers d'euros</strong> et des semaines de développement.</li>
+      <li>Les outils génériques en ligne <strong>ne correspondent ni à la marque, ni à l'offre, ni au tunnel</strong> du client.</li>
+      <li>Un formulaire de contact classique ne donne <strong>aucune raison immédiate</strong> au visiteur de laisser son email.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">La solution</div>
+    <h2>Un calculateur interactif, embeddable, à votre marque</h2>
+    <div class="grid">
+      <div class="box"><h3>Instantané</h3><p>Le visiteur obtient son estimation en 30 secondes, sans compte ni friction.</p></div>
+      <div class="box"><h3>Qualifiant</h3><p>Pour recevoir le détail, il laisse son email professionnel : vous avez un lead qualifié.</p></div>
+      <div class="box"><h3>White-label</h3><p>Aux couleurs et au nom de votre client. Intégration en 2 lignes de code, compatible tous CMS.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Le produit</div>
+    <h2>Deux presets prêts à l'emploi, des configs sur mesure à la demande</h2>
+    <ul>
+      <li><strong>ROI temps :</strong> estime le gain annuel d'une automatisation (heures libérées, euros économisés).</li>
+      <li><strong>Estimation de budget :</strong> fourchette de prix projet en fonction du type, des options et du délai.</li>
+      <li>Widget JavaScript <strong>sans dépendance</strong>, responsive, avec capture d'email et export des résultats.</li>
+      <li>Hébergement, maintenance et mises à jour <strong>inclus dans l'abonnement</strong>.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Modèle économique</div>
+    <h2>Un paiement d'installation, un revenu récurrent</h2>
+    <div class="grid">
+      <div class="box"><h3>Pack Lancement</h3><div class="price">1 490 € <small>HT unique</small></div><p style="margin-top:10px;">2 calculateurs, 12 mois inclus.</p></div>
+      <div class="box"><h3>Installation</h3><div class="price">490 € <small>HT unique</small></div><p style="margin-top:10px;">+ 39 €/mois par calculateur.</p></div>
+      <div class="box"><h3>Offre Agence</h3><div class="price">99 € <small>HT / mois</small></div><p style="margin-top:10px;">Jusqu'à 5 calculateurs white-label.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Marché</div>
+    <h2>Un besoin réel, des alternatives imparfaites</h2>
+    <ul>
+      <li>Côté outils : des calculateurs génériques bradés (quelques dollars par mois), <strong>sans personnalisation ni white-label</strong>.</li>
+      <li>Côté sur-mesure : des studios qui facturent <strong>des développements lourds</strong>, inadaptés aux PME.</li>
+      <li>Côté gratuit : des calculateurs offerts par les agences, <strong>enfermés dans leur propre acquisition</strong>.</li>
+      <li>Notre position : <span class="accent">le milieu de gamme white-label, rentable en récurrence</span>.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Acquisition</div>
+    <h2>Prospection ciblée, message personnalisé, preuve par la démo</h2>
+    <ul>
+      <li><strong>Cible n°1 :</strong> agences web qui livrent des sites B2B (offre Agence white-label).</li>
+      <li><strong>Cible n°2 :</strong> agences lead generation et consultants B2B (offre directe).</li>
+      <li>Approche : email personnalisé avec <strong>une idée concrète pour leur site</strong>, puis démo en 15 minutes.</li>
+      <li>Levier : la démo interactive elle-même, qui prouve la valeur en 30 secondes.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Traction & feuille de route</div>
+    <h2>MVP livré, première vague de prospects identifiée</h2>
+    <ul>
+      <li>Widget v1.0 testé, page de vente, page de démo, support de pitch.</li>
+      <li>Liste de prospects qualifiés avec angles et messages personnalisés.</li>
+      <li>Prochaines étapes : mise en ligne, endpoint de leads, paiement en ligne, 20 premières prises de contact.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Économie unitaire</div>
+    <h2>La récurrence fait la différence</h2>
+    <ul>
+      <li><strong>10 clients Pro :</strong> 390 €/mois de MRR, sans intervention lourde.</li>
+      <li><strong>3 agences partenaires :</strong> 297 €/mois, plus les installations.</li>
+      <li>Un pack Lancement à 1 490 € couvre <strong>plus d'un an</strong> d'abonnement Pro sur 2 calculateurs.</li>
+      <li>Coûts d'exploitation : hébergement statique quasi nul, support email asynchrone.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Contact</div>
+    <h2>Parlons de votre prochain calculateur</h2>
+    <p>Démo interactive disponible · Réponse sous 24 h ouvrées · Sans engagement.</p>
+    <p><strong>contact@calcwise.fr</strong></p>
+  </section>
+
+  <div class="hint">← → pour naviguer · Ctrl+P pour exporter en PDF</div>
+  <div class="nav">
+    <span class="counter"></span>
+    <button class="secondary" id="prev">←</button>
+    <button id="next">→</button>
+  </div>
+
+  <script>
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+    var index = 0;
+    function show(i) {
+      index = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach(function (s, j) { s.classList.toggle('active', j === index); });
+      document.querySelector('.counter').textContent = (index + 1) + ' / ' + slides.length;
+    }
+    document.getElementById('next').addEventListener('click', function () { show(index + 1); });
+    document.getElementById('prev').addEventListener('click', function () { show(index - 1); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') show(index + 1);
+      if (e.key === 'ArrowLeft') show(index - 1);
+    });
+    show(0);
+  </script>
+</body>
+</html>

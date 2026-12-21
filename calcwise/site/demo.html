@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calcwise — Démo du calculateur ROI temps</title>
+  <meta name="description" content="Démo en conditions réelles d'un calculateur interactif Calcwise, embeddable sur n'importe quel site.">
+  <style>
+    body { margin: 0; background: #f8fafc; }
+    header { text-align: center; padding: 48px 20px 8px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    header h1 { font-size: 28px; margin: 0 0 8px; }
+    header p { color: #64748b; margin: 0 0 32px; }
+    main { padding: 0 20px 48px; }
+    .embed { max-width: 720px; margin: 32px auto 0; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #334155; white-space: pre-wrap; word-break: break-all; }
+    .embed h2 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; margin: 0 0 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Démo Calcwise</h1>
+    <p>Ce calculateur fonctionne tel quel. C'est exactement celui que vos clients intègreront sur leur site.</p>
+  </header>
+  <main>
+    <div data-calcwise="roi-temps"></div>
+
+    <div class="embed">
+      <h2>Intégration en 2 lignes de code</h2>
+      &lt;div data-calcwise="roi-temps"&gt;&lt;/div&gt;
+      &lt;script src="https://VOTRE-DOMAINE/widget/calcwise-widget.js"&gt;&lt;/script&gt;
+    </div>
+  </main>
+  <script src="../widget/calcwise-widget.js"></script>
+</body>
+</html>
